@@ -261,35 +261,45 @@ Worked on practical engineering and AI/IoT-oriented development involving:
 
 ---
 
-# 🎯 Areas I Love Working On
+## 🎯 Areas I Love Exploring & Building
 
-```yaml
-Artificial Intelligence:
-  - Generative AI
-  - Large Language Models
-  - RAG
-  - AI Agents
-  - Multi-Agent Systems
+> Exploring the boundaries of Artificial Intelligence and Software Engineering to turn innovative ideas into intelligent, real-world solutions.
 
-Machine Learning:
-  - Computer Vision
-  - NLP
-  - Deep Learning
-  - Audio / Speech AI
+### 🧠 Artificial Intelligence & Intelligent Systems
+- Generative AI & Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Autonomous AI Agents
+- Multi-Agent Systems & Orchestration
+- Context-Aware Intelligent Applications
 
-Software Engineering:
-  - Full-Stack Development
-  - APIs
-  - Cloud Applications
-  - DevOps
+### 🔬 Machine Learning & Perception
+- Computer Vision & Image Intelligence
+- Natural Language Processing (NLP)
+- Deep Learning & Neural Networks
+- Audio Processing & Speech AI
+- Applied Machine Learning Research
 
-Emerging Technology:
-  - AIoT
-  - Intelligent Automation
-  - Human-AI Interaction
-  - Applied Research
-```
+### ⚙️ Software Engineering & Infrastructure
+- Full-Stack Development
+- Backend Engineering & REST APIs
+- Cloud-Native Applications
+- DevOps & CI/CD Pipelines
+- System Design & Scalable Architecture
 
+### 🚀 Emerging Technologies & Innovation
+- Artificial Intelligence of Things (AIoT)
+- Edge AI & Intelligent Automation
+- Human-AI Interaction
+- Research-Driven Development
+- Experimental & Autonomous Systems
+
+---
+
+### 💡 My Engineering Philosophy
+
+I believe technology should go beyond automation — it should create systems that can **learn, reason, adapt, and solve meaningful real-world problems.**
+
+`Imagine → Experiment → Engineer → Innovate`
 ---
 
 # 🤝 Let's Build Something Together
