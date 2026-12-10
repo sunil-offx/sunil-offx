@@ -10,7 +10,7 @@
 
 ### 🤖 AI/ML Engineer • Generative AI Enthusiast • Full-Stack Developer • Builder
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+AI-powered+solutions+%F0%9F%A4%96;Exploring+Generative+AI+%26+LLMs+%F0%9F%A7%A0;Full-Stack+Developer+%F0%9F%92%BB;AIoT+%26+Intelligent+Systems+Builder+%F0%9F%9A%80;Turning+Ideas+into+Real-World+Products+%F0%9F%94%A5" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+AI-powered+solutions+%F0%9F%A4%96;Exploring+Generative+AI+%26+LLMs+%F0%9F%A7%A0;Full-Stack+Developer+%F0%9F%92%BB;Cloud+%26Computing+%F0%9F%9A%80;Cyber+Security+%F0%9F%94%A5" alt="Typing SVG" />
 
 <br/>
 
